@@ -1,0 +1,1 @@
+# y-ld-r-m-harfiyat1
